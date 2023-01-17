@@ -6,19 +6,19 @@
 |              | TUC Combined Regional |  |  | tuc_combined_regional |  |
 |              | TUC Combined Regiona Tiered |  |  | tuc_combined_rttp |  |
 | | | | | | |
-| CATALOG Products | | | | | |
-|  | SRE | SRE_AOW | | | |
-|  |     | SRE_DEV_CLASS_DISC | | | |
+| CATALOG Products | | | | | catalog_discount, charge |
+|  | SRE | SRE_AOW | | sre_catalog | |
+|  |     | SRE_DEV_CLASS_DISC | | sre_discount | |
 |  |     | SRE_CATALOG | | | |
 |  |     | SRE_PRICES | | | |
-|  |     | SRE_COM | | | |
-|  | MSS | MSS_CATALOG | | | |
-|  |     | MSS_DEV_CLASS_DISC | | | |
-|  | CMSS | CMSS_CATALOG | | | |
-|  |      | CMSS_DATA_CLASS_DISC | | | |
+|  |     | SRE_COM | | sre_monthly_payment_factor | |
+|  | MSS | MSS_CATALOG | | mss_catalog | |
+|  |     | MSS_DEV_CLASS_DISC | | mss_catalog_discount | |
+|  | CMSS | CMSS_CATALOG | | cmss_catalog | |
+|  |      | CMSS_DATA_CLASS_DISC | | cmss_catalog_discount | |
 |  | Cloud | | | | |
-|  | MWS | MWS_CATALOG | | | |
-|  |     | MWS_DEV_CLASS_DISC | | | |
+|  | MWS | MWS_CATALOG | | mws_catalog | |
+|  |     | MWS_DEV_CLASS_DISC | | mws_catalog_discount | |
 | | | | | | |
 | CLIN Price |  |  |  | | Region removed? |
 |  | UCS | Auto Sold |  | | |
