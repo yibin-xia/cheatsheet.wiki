@@ -1,24 +1,24 @@
 | category | category_type | category_sub_type | others | Table | Notes |
 | ------ | ----- | ------ | ------ | ------ | ------ |
-| CLIN Catalog | null | null | null | | |
+| CLIN Catalog |  |  |  |  |  |
 |  |  |  |  |  |  |
-| TUC Combined | TUC Combined | null | | | |
-|  | TUC Combined Regional | null | | | |
-|  | TUC Combined Regiona Tiered | null | | | |
+| TUC Combined | TUC Combined |  |  |  |  |
+|              | TUC Combined Regional |  |  |  |  |
+|              | TUC Combined Regiona Tiered |  |  |  |  |
 |  |  |  |  |  |  |
 | CATALOG Products | | | | | |
 |  | SRE | SRE_AOW | | | |
-|  |  | SRE_DEV_CLASS_DISC | | | |
-|  |  | SRE_CATALOG | | | |
-|  |  | SRE_PRICES | | | |
-|  |  | SRE_COM | | | |
+|  |     | SRE_DEV_CLASS_DISC | | | |
+|  |     | SRE_CATALOG | | | |
+|  |     | SRE_PRICES | | | |
+|  |     | SRE_COM | | | |
 |  | MSS | MSS_CATALOG | | | |
-|  |  | MSS_DEV_CLASS_DISC | | | |
+|  |     | MSS_DEV_CLASS_DISC | | | |
 |  | CMSS | CMSS_CATALOG | | | |
-|  |  | CMSS_DATA_CLASS_DISC | | | |
-|  | Cloud | null | | | |
+|  |      | CMSS_DATA_CLASS_DISC | | | |
+|  | Cloud | | | | |
 |  | MWS | MWS_CATALOG | | | |
-|  |  | MWS_DEV_CLASS_DISC | | | |
+|  |     | MWS_DEV_CLASS_DISC | | | |
 |  |  |  |  |  |  |
 | CLIN Price |  |  |  | | Region removed? |
 |  | UCS | Auto Sold | null | | |
