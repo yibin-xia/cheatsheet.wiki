@@ -2,9 +2,9 @@
 | ------ | ----- | ------ | ------ | ------ | ------ |
 | CLIN Catalog |  |  |  | clin_catalog | clin_attribute? |
 | | | | | | |
-| TUC Combined | TUC Combined |  |  |  |  |
-|              | TUC Combined Regional |  |  |  |  |
-|              | TUC Combined Regiona Tiered |  |  |  |  |
+| TUC Combined | TUC Combined |  |  | clin_component |  |
+|              | TUC Combined Regional |  |  | tuc_combined_regional |  |
+|              | TUC Combined Regiona Tiered |  |  | tuc_combined_rttp |  |
 | | | | | | |
 | CATALOG Products | | | | | |
 |  | SRE | SRE_AOW | | | |
