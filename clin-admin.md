@@ -1,11 +1,11 @@
 | category | category_type | category_sub_type | others | Table | Notes |
 | ------ | ----- | ------ | ------ | ------ | ------ |
 | CLIN Catalog |  |  |  |  |  |
-|  |  |  |  |  |  |
+| | | | | | |
 | TUC Combined | TUC Combined |  |  |  |  |
 |              | TUC Combined Regional |  |  |  |  |
 |              | TUC Combined Regiona Tiered |  |  |  |  |
-|  |  |  |  |  |  |
+| | | | | | |
 | CATALOG Products | | | | | |
 |  | SRE | SRE_AOW | | | |
 |  |     | SRE_DEV_CLASS_DISC | | | |
@@ -19,7 +19,7 @@
 |  | Cloud | | | | |
 |  | MWS | MWS_CATALOG | | | |
 |  |     | MWS_DEV_CLASS_DISC | | | |
-|  |  |  |  |  |  |
+| | | | | | |
 | CLIN Price |  |  |  | | Region removed? |
 |  | UCS | Auto Sold |  | | |
 |  |     | Product | UCS_SERVICE_TYPES | | |
@@ -60,7 +60,14 @@
 |  |     | FEATURE | IPS_OPTIONAL_FEATURES | | |
 |  | SONETS | Auto Sold | | | |
 |  |        | PRODUCT | SONETS_TUC | | |
-|  | CHS | | | | |
+|  | CHS | Auto Sold | | | |
+|  |     | USAGE | CHS_MANDATORY_USAGE | | |
+|  |     | PRODUCT | CHS_RACK_SERVICE | | |
+|  |     |         | CHS_INTERNET_BANDWIDTH | | |
+|  |     |         | CHS_TUC | | |
+|  |     | FEATURE | CHS_RACK_FEATURES | | |
+|  |     |         | CHS_FEATURES | | |
+| | | | | | |
 |  | DFS | | | | |
 |  | MTIPSTLS | | | | |
 |  | MNS | | | | |
