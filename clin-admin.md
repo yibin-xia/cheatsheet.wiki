@@ -2,7 +2,8 @@
 | ------ | ----- | ------ | ------ | ------ | ------ |
 | CLIN Catalog | null | null | null | | |
 |  |  |  |  |  |  |
-| CATALOG Products | SRE | SRE_AOW | | | |
+| CATALOG Products | | | | | |
+|  | SRE | SRE_AOW | | | |
 |  |  | SRE_DEV_CLASS_DISC | | | |
 |  |  | SRE_CATALOG | | | |
 |  |  | SRE_PRICES | | | |
