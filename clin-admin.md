@@ -2,6 +2,10 @@
 | ------ | ----- | ------ | ------ | ------ | ------ |
 | CLIN Catalog | null | null | null | | |
 |  |  |  |  |  |  |
+| TUC Combined | TUC Combined | null | | | |
+|  | TUC Combined Regional | null | | | |
+|  | TUC Combined Regiona Tiered | null | | | |
+|  |  |  |  |  |  |
 | CATALOG Products | | | | | |
 |  | SRE | SRE_AOW | | | |
 |  |  | SRE_DEV_CLASS_DISC | | | |
@@ -16,7 +20,7 @@
 |  | MWS | MWS_CATALOG | | | |
 |  |  | MWS_DEV_CLASS_DISC | | | |
 |  |  |  |  |  |  |
-| New CLIN Price |  |  |  | | Region removed? |
+| CLIN Price |  |  |  | | Region removed? |
 |  | UCS | Auto Sold | null | | |
 |  |  | Product | UCS_SERVICE_TYPES | | |
 |  |  |  | UCS_TUC | | |
@@ -42,54 +46,50 @@
 |  |  | PRODUCT | PASS | | |
 |  |  |  | PASS_TUC | | |
 |  | WCS | Auto Sold | null | | |
-|  | WCS | PRODUCT | WCS_SUBSCRIPTION | | |
-|  | WCS | PRODUCT | WCS_TUC | | |
-|  | WCS | PRODUCT | WCS_EVENT | | |
-|  | WCS | PRODUCT | WCS_USAGE | | |
-|  | WCS | FEATURE | WCS_OPTIONAL_FEATURE | | |
+|  |  | PRODUCT | WCS_SUBSCRIPTION | | |
+|  |  |  | WCS_TUC | | |
+|  |  |  | WCS_EVENT | | |
+|  |  |  | WCS_USAGE | | |
+|  |  | FEATURE | WCS_OPTIONAL_FEATURE | | |
 |  | SRE | Auto Sold | | | |
-|  | SRE | SRE | SRE_CLIN | | |
-|  | SRE | SRE | SRE_ITEM_CLIN | | |
+|  |  | SRE | SRE_CLIN | | |
+|  |  |  | SRE_ITEM_CLIN | | |
 |  | IPS | Auto Sold | | | |
-|  | IPS | PRODUCT | IPS_SERVICE_TYPES | | |
-|  | IPS | PRODUCT | IPS_TUC | | |
-| New CLIN Price | IPS | FEATURE | IPS_OPTIONAL_FEATURES | | |
-| New CLIN Price | SONETS | | | | |
-| New CLIN Price | CHS | | | | |
-| New CLIN Price | DFS | | | | |
-| New CLIN Price | MTIPSTLS | | | | |
-| New CLIN Price | MNS | | | | |
-| New CLIN Price | MSSTLS |  | | | |
-| New CLIN Price | VTS |  | | | |
-| New CLIN Price | CMSS |  | | | |
-| New CLIN Price | PLS |  | | | |
-| New CLIN Price | VPNS |  | | | |
-| New CLIN Price | CFSS |  | | | |
-| New CLIN Price | LABOR |  | | | |
-| New CLIN Price | AA |  | | | |
-| New CLIN Price | CSDS |  | | | |
-| New CLIN Price | TFS |  | | | |
-| New CLIN Price | MTIPS |  | | | |
-| New CLIN Price | General_ICB |  | | | |
-| New CLIN Price | IPSS |  | | | |
-| New CLIN Price | SaaS |  | | | |
-| New CLIN Price | IaaS |  | | | |
-| New CLIN Price | MWS |  | | | |
-| New CLIN Price | SDWANS |  | | | |
-| New CLIN Price | OWS |  | | | |
-| New CLIN Price | MSS |  | | | |
-| New CLIN Price | ACS |  | | | |
-| New CLIN Price | GEN |  | | | |
-| New CLIN Price | CCS |  | | | |
-| New CLIN Price | CSVS |  | | | |
-| New CLIN Price | MMS |  | | | |
-| New CLIN Price | CW |  | | | |
-| New CLIN Price | CDNS | Auto Sold | null | | |
-| New CLIN Price | CDNS | PRODUCT | CDNS_PRODUCT | | |
-| New CLIN Price | CDNS | PRODUCT | CDNS_TUC | | |
+|  |  | PRODUCT | IPS_SERVICE_TYPES | | |
+|  |  |  | IPS_TUC | | |
+|  |  | FEATURE | IPS_OPTIONAL_FEATURES | | |
+|  | SONETS | | | | |
+|  | CHS | | | | |
+|  | DFS | | | | |
+|  | MTIPSTLS | | | | |
+|  | MNS | | | | |
+|  | MSSTLS |  | | | |
+|  | VTS |  | | | |
+|  | CMSS |  | | | |
+|  | PLS |  | | | |
+|  | VPNS |  | | | |
+|  | CFSS |  | | | |
+|  | LABOR |  | | | |
+|  | AA |  | | | |
+|  | CSDS |  | | | |
+|  | TFS |  | | | |
+|  | MTIPS |  | | | |
+|  | General_ICB |  | | | |
+|  | IPSS |  | | | |
+|  | SaaS |  | | | |
+|  | IaaS |  | | | |
+|  | MWS |  | | | |
+|  | SDWANS |  | | | |
+|  | OWS |  | | | |
+|  | MSS |  | | | |
+|  | ACS |  | | | |
+|  | GEN |  | | | |
+|  | CCS |  | | | |
+|  | CSVS |  | | | |
+|  | MMS |  | | | |
+|  | CW |  | | | |
+|  | CDNS | Auto Sold | null | | |
+|  | CDNS | PRODUCT | CDNS_PRODUCT | | |
+|  | CDNS | PRODUCT | CDNS_TUC | | |
 |  |  |  |  |  |  |
 | Auto-Sold | null | null | null |  | will be removed? |
-|  |  |  |  |  |  |
-| TUC Combined | TUC Combined | null | | | |
-| TUC Combined | TUC Combined Regional | null | | | |
-| TUC Combined | TUC Combined Regiona Tiered | null | | | |
