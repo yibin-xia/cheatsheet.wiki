@@ -1,6 +1,6 @@
 | category | category_type | category_sub_type | others | Table | Notes |
 | ------ | ----- | ------ | ------ | ------ | ------ |
-| CLIN Catalog |  |  |  |  |  |
+| CLIN Catalog |  |  |  | clin_catalog | clin_attribute? |
 | | | | | | |
 | TUC Combined | TUC Combined |  |  |  |  |
 |              | TUC Combined Regional |  |  |  |  |
