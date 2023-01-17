@@ -21,10 +21,10 @@
 |  |     | MWS_DEV_CLASS_DISC | | | |
 |  |  |  |  |  |  |
 | CLIN Price |  |  |  | | Region removed? |
-|  | UCS | Auto Sold | null | | |
+|  | UCS | Auto Sold |  | | |
 |  |  | Product | UCS_SERVICE_TYPES | | |
 |  |  |  | UCS_TUC | | |
-|  | ETS | Auto Sold | null | | |
+|  | ETS | Auto Sold |  | | |
 |  |  | USAGE | ETS_E-LAN_BANDWIDTH-ON-DEMAND_USAGE| | |
 |  |  |  | ETS_E-LAN_BURSTABLE_OVERAGE_USAGE| | |
 |  |  | PRODUCT | ETES_E-LAN | | |
