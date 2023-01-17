@@ -1,10 +1,6 @@
 | category | category_type | category_sub_type | others | Table | Notes |
 | ------ | ----- | ------ | ------ | ------ | ------ |
 | CLIN Catalog | null | null | null | | |
-| Charge Unit | null | null | null | | |
-| Product Group | null | null | null | | |
-| Product | null | null | null | | |
-| CLIN Group | null | null | null | | |
 |  |  |  |  |  |  |
 | CATALOG Products | SRE | SRE_AOW | | | |
 | CATALOG Products | SRE | SRE_DEV_CLASS_DISC | | | |
@@ -20,8 +16,8 @@
 | CATALOG Products | MWS | MWS_DEV_CLASS_DISC | | | |
 |  |  |  |  |  |  |
 | New CLIN Price | xxx | xxx | xxx | | Region removed? |
-| New CLIN Price | UCS | Auto Sold | null | | |
-| New CLIN Price | UCS | Product | UCS_SERVICE_TYPES | | |
+| | UCS | Auto Sold | null | | |
+| | UCS | Product | UCS_SERVICE_TYPES | | |
 | New CLIN Price | UCS | Product | UCS_TUC | | |
 | New CLIN Price | ETS | Auto Sold | null | | |
 | New CLIN Price | ETS | USAGE | ETS_E-LAN_BANDWIDTH-ON-DEMAND_USAGE| | |
