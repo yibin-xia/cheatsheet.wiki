@@ -1,7 +1,7 @@
 | category | category_type | category_sub_type | others | Table | Notes |
 | ------ | ----- | ------ | ------ | ------ | ------ |
 | CLIN Catalog | null | null | null | | |
-| - | - | - | - | - | - |
+|  |  |  |  |  |  |
 | TUC Combined | TUC Combined | null | | | |
 |  | TUC Combined Regional | null | | | |
 |  | TUC Combined Regiona Tiered | null | | | |
@@ -91,5 +91,5 @@
 |  | CDNS | Auto Sold | null | | |
 |  |  | PRODUCT | CDNS_PRODUCT | | |
 |  |  |  | CDNS_TUC | | |
-| - | - | - | - | - | - |
+|  |  |  |  |  |  |
 | Auto-Sold | null | null | null |  | will be removed? |
