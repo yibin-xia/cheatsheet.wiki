@@ -3,17 +3,17 @@
 | CLIN Catalog | null | null | null | | |
 |  |  |  |  |  |  |
 | CATALOG Products | SRE | SRE_AOW | | | |
-| CATALOG Products | SRE | SRE_DEV_CLASS_DISC | | | |
-| CATALOG Products | SRE | SRE_CATALOG | | | |
-| CATALOG Products | SRE | SRE_PRICES | | | |
-| CATALOG Products | SRE | SRE_COM | | | |
-| CATALOG Products | MSS | MSS_CATALOG | | | |
-| CATALOG Products | MSS | MSS_DEV_CLASS_DISC | | | |
-| CATALOG Products | CMSS | CMSS_CATALOG | | | |
-| CATALOG Products | CMSS | CMSS_DATA_CLASS_DISC | | | |
-| CATALOG Products | Cloud | null | | | |
-| CATALOG Products | MWS | MWS_CATALOG | | | |
-| CATALOG Products | MWS | MWS_DEV_CLASS_DISC | | | |
+|  | SRE | SRE_DEV_CLASS_DISC | | | |
+|  |  | SRE_CATALOG | | | |
+|  |  | SRE_PRICES | | | |
+|  |  | SRE_COM | | | |
+|  | MSS | MSS_CATALOG | | | |
+|  |  | MSS_DEV_CLASS_DISC | | | |
+|  | CMSS | CMSS_CATALOG | | | |
+|  |  | CMSS_DATA_CLASS_DISC | | | |
+|  | Cloud | null | | | |
+|  | MWS | MWS_CATALOG | | | |
+|  |  | MWS_DEV_CLASS_DISC | | | |
 |  |  |  |  |  |  |
 | New CLIN Price | xxx | xxx | xxx | | Region removed? |
 | | UCS | Auto Sold | null | | |
