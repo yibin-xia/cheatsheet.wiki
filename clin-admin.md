@@ -2,7 +2,6 @@
 | ------ | ----- | ------ | ------ | ------ | ------ |
 | CLIN Catalog | null | null | null | | |
 |  |  |  |  |  |  |
-
 | CATALOG Products | | | | | |
 |  | SRE | SRE_AOW | | | |
 |  |  | SRE_DEV_CLASS_DISC | | | |
@@ -17,7 +16,6 @@
 |  | MWS | MWS_CATALOG | | | |
 |  |  | MWS_DEV_CLASS_DISC | | | |
 |  |  |  |  |  |  |
-
 | New CLIN Price |  |  |  | | Region removed? |
 |  | UCS | Auto Sold | null | | |
 |  |  | Product | UCS_SERVICE_TYPES | | |
