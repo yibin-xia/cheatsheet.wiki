@@ -5,7 +5,7 @@
 | Product Group | null | null | null | | |
 | Product | null | null | null | | |
 | CLIN Group | null | null | null | | |
-| ------ | ----- | ------ | ------ | ------ | ------ |
+|  |  |  | |  |  |
 | CATALOG Products | SRE | SRE_AOW | | | |
 | CATALOG Products | SRE | SRE_DEV_CLASS_DISC | | | |
 | CATALOG Products | SRE | SRE_CATALOG | | | |
