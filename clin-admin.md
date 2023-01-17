@@ -2,6 +2,7 @@
 | ------ | ----- | ------ | ------ | ------ | ------ |
 | CLIN Catalog | null | null | null | | |
 |  |  |  |  |  |  |
+
 | CATALOG Products | | | | | |
 |  | SRE | SRE_AOW | | | |
 |  |  | SRE_DEV_CLASS_DISC | | | |
@@ -16,22 +17,23 @@
 |  | MWS | MWS_CATALOG | | | |
 |  |  | MWS_DEV_CLASS_DISC | | | |
 |  |  |  |  |  |  |
-| New CLIN Price | xxx | xxx | xxx | | Region removed? |
-| | UCS | Auto Sold | null | | |
-| | UCS | Product | UCS_SERVICE_TYPES | | |
-| New CLIN Price | UCS | Product | UCS_TUC | | |
-| New CLIN Price | ETS | Auto Sold | null | | |
-| New CLIN Price | ETS | USAGE | ETS_E-LAN_BANDWIDTH-ON-DEMAND_USAGE| | |
-| New CLIN Price | ETS | USAGE | ETS_E-LAN_BURSTABLE_OVERAGE_USAGE| | |
-| New CLIN Price | ETS | PRODUCT | ETES_E-LAN | | |
-| New CLIN Price | ETS | PRODUCT | ETS_E-LINE | | |
-| New CLIN Price | ETS | PRODUCT | ETS_TUC | | |
-| New CLIN Price | ETS | FEATURE | ETS_E-LAN_OPTIONAL_FEATURES | | |
-| New CLIN Price | ETS | FEATURE | ETS_E-LINE_EVC_FEATURES | | |
-| New CLIN Price | ETS | FEATURE | ETS_E-LINE_OPTIONAL_FEATURES | | |
-| New CLIN Price | IPVS | Auto Sold | | | |
-| New CLIN Price | IPVS | USAGE| IPVS_MANDATORY_SIP_TRUNK | | |
-| New CLIN Price | IPVS | USAGE| IPVS_MANDATORY_USAGE | | |
+
+| New CLIN Price |  |  |  | | Region removed? |
+|  | UCS | Auto Sold | null | | |
+|  |  | Product | UCS_SERVICE_TYPES | | |
+|  |  | Product | UCS_TUC | | |
+|  | ETS | Auto Sold | null | | |
+|  |  | USAGE | ETS_E-LAN_BANDWIDTH-ON-DEMAND_USAGE| | |
+|  |  | USAGE | ETS_E-LAN_BURSTABLE_OVERAGE_USAGE| | |
+|  |  | PRODUCT | ETES_E-LAN | | |
+|  |  | PRODUCT | ETS_E-LINE | | |
+|  |  | PRODUCT | ETS_TUC | | |
+|  |  | FEATURE | ETS_E-LAN_OPTIONAL_FEATURES | | |
+|  |  | FEATURE | ETS_E-LINE_EVC_FEATURES | | |
+|  |  | FEATURE | ETS_E-LINE_OPTIONAL_FEATURES | | |
+|  | IPVS | Auto Sold | | | |
+|  |  | USAGE| IPVS_MANDATORY_SIP_TRUNK | | |
+|  | IPVS | USAGE| IPVS_MANDATORY_USAGE | | |
 | New CLIN Price | IPVS | PRODUCT | IPVS | | |
 | New CLIN Price | IPVS | PRODUCT | IPVS_Managed_LAN | | |
 | New CLIN Price | IPVS | PRODUCT | IPVS_SIP_Trunk | | |
