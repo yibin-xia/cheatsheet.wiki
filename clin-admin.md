@@ -5,7 +5,7 @@
 | Product Group | null | null | null | | |
 | Product | null | null | null | | |
 | CLIN Group | null | null | null | | |
-|  |  |  | |  |  |
+|  |  |  |  |  |  |
 | CATALOG Products | SRE | SRE_AOW | | | |
 | CATALOG Products | SRE | SRE_DEV_CLASS_DISC | | | |
 | CATALOG Products | SRE | SRE_CATALOG | | | |
@@ -18,7 +18,7 @@
 | CATALOG Products | Cloud | null | | | |
 | CATALOG Products | MWS | MWS_CATALOG | | | |
 | CATALOG Products | MWS | MWS_DEV_CLASS_DISC | | | |
-| ------ | ----- | ------ | ------ | ------ | ------ |
+|  |  |  |  |  |  |
 | New CLIN Price | xxx | xxx | xxx | | Region removed? |
 | New CLIN Price | UCS | Auto Sold | null | | |
 | New CLIN Price | UCS | Product | UCS_SERVICE_TYPES | | |
@@ -90,10 +90,13 @@
 | New CLIN Price | CDNS | Auto Sold | null | | |
 | New CLIN Price | CDNS | PRODUCT | CDNS_PRODUCT | | |
 | New CLIN Price | CDNS | PRODUCT | CDNS_TUC | | |
+|  |  |  |  |  |  |
 | Auto-Sold | null | null | null |  | will be removed? |
+|  |  |  |  |  |  |
 | TUC Combined | TUC Combined | null | | | |
 | TUC Combined | TUC Combined Regional | null | | | |
 | TUC Combined | TUC Combined Regiona Tiered | null | | | |
+|  |  |  |  |  |  |
 | Modify CLIN Price | | | | | |
 | Extend CLIN Price | | | | | |
 | CLIN Explorer | | | | | |
