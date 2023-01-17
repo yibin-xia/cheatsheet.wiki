@@ -19,40 +19,40 @@
 | New CLIN Price |  |  |  | | Region removed? |
 |  | UCS | Auto Sold | null | | |
 |  |  | Product | UCS_SERVICE_TYPES | | |
-|  |  | Product | UCS_TUC | | |
+|  |  |  | UCS_TUC | | |
 |  | ETS | Auto Sold | null | | |
 |  |  | USAGE | ETS_E-LAN_BANDWIDTH-ON-DEMAND_USAGE| | |
-|  |  | USAGE | ETS_E-LAN_BURSTABLE_OVERAGE_USAGE| | |
+|  |  |  | ETS_E-LAN_BURSTABLE_OVERAGE_USAGE| | |
 |  |  | PRODUCT | ETES_E-LAN | | |
-|  |  | PRODUCT | ETS_E-LINE | | |
-|  |  | PRODUCT | ETS_TUC | | |
+|  |  |  | ETS_E-LINE | | |
+|  |  |  | ETS_TUC | | |
 |  |  | FEATURE | ETS_E-LAN_OPTIONAL_FEATURES | | |
-|  |  | FEATURE | ETS_E-LINE_EVC_FEATURES | | |
-|  |  | FEATURE | ETS_E-LINE_OPTIONAL_FEATURES | | |
+|  |  |  | ETS_E-LINE_EVC_FEATURES | | |
+|  |  |  | ETS_E-LINE_OPTIONAL_FEATURES | | |
 |  | IPVS | Auto Sold | | | |
-|  |  | USAGE| IPVS_MANDATORY_SIP_TRUNK | | |
-|  | IPVS | USAGE| IPVS_MANDATORY_USAGE | | |
-| New CLIN Price | IPVS | PRODUCT | IPVS | | |
-| New CLIN Price | IPVS | PRODUCT | IPVS_Managed_LAN | | |
-| New CLIN Price | IPVS | PRODUCT | IPVS_SIP_Trunk | | |
-| New CLIN Price | IPVS | PRODUCT | IPVS_TUC | | |
-| New CLIN Price | IPVS | FEATURE | IPVS_OPTIONAL_FEATURES | | |
-| New CLIN Price | IPVS | FEATURE | IPVS_SIP_TRUNK_OPTIONAL_FEATURES | | |
-| New CLIN Price | PaaS | Auto Sold | | | |
-| New CLIN Price | PaaS | PRODUCT | PASS | | |
-| New CLIN Price | PaaS | PRODUCT | PASS_TUC | | |
-| New CLIN Price | WCS | Auto Sold | null | | |
-| New CLIN Price | WCS | PRODUCT | WCS_SUBSCRIPTION | | |
-| New CLIN Price | WCS | PRODUCT | WCS_TUC | | |
-| New CLIN Price | WCS | PRODUCT | WCS_EVENT | | |
-| New CLIN Price | WCS | PRODUCT | WCS_USAGE | | |
-| New CLIN Price | WCS | FEATURE | WCS_OPTIONAL_FEATURE | | |
-| New CLIN Price | SRE | Auto Sold | | | |
-| New CLIN Price | SRE | SRE | SRE_CLIN | | |
-| New CLIN Price | SRE | SRE | SRE_ITEM_CLIN | | |
-| New CLIN Price | IPS | Auto Sold | | | |
-| New CLIN Price | IPS | PRODUCT | IPS_SERVICE_TYPES | | |
-| New CLIN Price | IPS | PRODUCT | IPS_TUC | | |
+|  |  | USAGE | IPVS_MANDATORY_SIP_TRUNK | | |
+|  |  | | IPVS_MANDATORY_USAGE | | |
+|  |  | PRODUCT | IPVS | | |
+|  |  |  | IPVS_Managed_LAN | | |
+|  |  |  | IPVS_SIP_Trunk | | |
+|  |  |  | IPVS_TUC | | |
+|  |  | FEATURE | IPVS_OPTIONAL_FEATURES | | |
+|  |  |  | IPVS_SIP_TRUNK_OPTIONAL_FEATURES | | |
+|  | PaaS | Auto Sold | | | |
+|  |  | PRODUCT | PASS | | |
+|  |  |  | PASS_TUC | | |
+|  | WCS | Auto Sold | null | | |
+|  | WCS | PRODUCT | WCS_SUBSCRIPTION | | |
+|  | WCS | PRODUCT | WCS_TUC | | |
+|  | WCS | PRODUCT | WCS_EVENT | | |
+|  | WCS | PRODUCT | WCS_USAGE | | |
+|  | WCS | FEATURE | WCS_OPTIONAL_FEATURE | | |
+|  | SRE | Auto Sold | | | |
+|  | SRE | SRE | SRE_CLIN | | |
+|  | SRE | SRE | SRE_ITEM_CLIN | | |
+|  | IPS | Auto Sold | | | |
+|  | IPS | PRODUCT | IPS_SERVICE_TYPES | | |
+|  | IPS | PRODUCT | IPS_TUC | | |
 | New CLIN Price | IPS | FEATURE | IPS_OPTIONAL_FEATURES | | |
 | New CLIN Price | SONETS | | | | |
 | New CLIN Price | CHS | | | | |
