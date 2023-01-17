@@ -1,5 +1,5 @@
 ### References
 
-* [clin admin](clin_admin)
+* [clin admin](clin-admin)
 * [glossary](glossary)
 * [links](links)
