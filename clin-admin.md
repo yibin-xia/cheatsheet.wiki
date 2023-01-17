@@ -96,7 +96,3 @@
 | TUC Combined | TUC Combined | null | | | |
 | TUC Combined | TUC Combined Regional | null | | | |
 | TUC Combined | TUC Combined Regiona Tiered | null | | | |
-|  |  |  |  |  |  |
-| Modify CLIN Price | | | | | |
-| Extend CLIN Price | | | | | |
-| CLIN Explorer | | | | | |
